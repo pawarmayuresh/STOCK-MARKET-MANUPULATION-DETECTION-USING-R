@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-04-12 11:10:31",
+  "symbols": ["SYNTHETIC_A", "SYNTHETIC_B", "SYNTHETIC_C"],
+  "records_per_symbol": 2000,
+  "total_records": 6000,
+  "manipulation_patterns": {
+    "pump_and_dump": 9,
+    "sudden_spikes": 15,
+    "volume_anomalies": 12,
+    "spoofing": 9
+  },
+  "files": {
+    "raw": ["data/synthetic/raw/SYNTHETIC_A.csv", "data/synthetic/raw/SYNTHETIC_B.csv", "data/synthetic/raw/SYNTHETIC_C.csv"],
+    "processed": ["data/synthetic/processed/SYNTHETIC_A_features.csv", "data/synthetic/processed/SYNTHETIC_B_features.csv", "data/synthetic/processed/SYNTHETIC_C_features.csv"],
+    "combined": "data/synthetic/combined_synthetic.csv"
+  }
+}

@@ -1,0 +1,40 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+data/features/*.csv
+
+# Keep structure but ignore content
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/features/.gitkeep
+
+# Logs
+logs/*.log
+logs/*.txt
+
+# Models
+models/*.rds
+models/*.pkl
+
+# Outputs
+outputs/*.png
+outputs/*.pdf
+outputs/*.html
+
+# API Keys
+config_local.R
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

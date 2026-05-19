@@ -1,0 +1,23 @@
+{
+  "symbol": "BNBUSDT",
+  "priceChange": "3.38000000",
+  "priceChangePercent": "0.574",
+  "weightedAvgPrice": "589.71385613",
+  "prevClosePrice": "588.81000000",
+  "lastPrice": "592.20000000",
+  "lastQty": "0.06100000",
+  "bidPrice": "592.20000000",
+  "bidQty": "16.80400000",
+  "askPrice": "592.21000000",
+  "askQty": "6.80300000",
+  "openPrice": "588.82000000",
+  "highPrice": "593.54000000",
+  "lowPrice": "586.63000000",
+  "volume": "54237.77500000",
+  "quoteVolume": "31984767.44336000",
+  "openTime": 1775235057849,
+  "closeTime": 1775321457849,
+  "firstId": 1464791552,
+  "lastId": 1465148216,
+  "count": 356665
+}

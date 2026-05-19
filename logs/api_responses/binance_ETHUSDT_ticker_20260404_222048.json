@@ -1,0 +1,23 @@
+{
+  "symbol": "ETHUSDT",
+  "priceChange": "3.96000000",
+  "priceChangePercent": "0.193",
+  "weightedAvgPrice": "2052.77676593",
+  "prevClosePrice": "2055.44000000",
+  "lastPrice": "2059.39000000",
+  "lastQty": "3.84260000",
+  "bidPrice": "2059.39000000",
+  "bidQty": "61.68160000",
+  "askPrice": "2059.40000000",
+  "askQty": "11.27500000",
+  "openPrice": "2055.43000000",
+  "highPrice": "2062.10000000",
+  "lowPrice": "2043.78000000",
+  "volume": "77307.96300000",
+  "quoteVolume": "158695990.26798100",
+  "openTime": 1775235048011,
+  "closeTime": 1775321448011,
+  "firstId": 3896910078,
+  "lastId": 3898023713,
+  "count": 1113636
+}
